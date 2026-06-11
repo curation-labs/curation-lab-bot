@@ -1,0 +1,16 @@
+# CurationBot Hermes Configuration
+# Copy to ~/.hermes/config.yaml on the server
+
+model:
+  default: anthropic/claude-3.5-haiku
+  max_tokens: 4096
+  provider: openrouter
+  base_url: https://openrouter.ai/api/v1
+
+slack:
+  require_mention: true
+  reply_in_thread: false
+
+display:
+  interim_assistant_messages: false
+  tool_progress: none
